@@ -21,7 +21,7 @@ Here are some articles and resources that document this project and its outcomes
 - [Social Media, Hate Speech, and Free Speech in Our Increasingly Globalized World](https://isca.indiana.edu/news-events/Awards-Ceremony.-Datathon-and-Hackathon-Competition.html)
 - [Report by the winning team](https://jan-fiedler.net/nlp-identifying-antisemitic-tweets/)
 
-The [award ceremony](https://isca.indiana.edu/news-events/Awards-Ceremony.-Datathon-and-Hackathon-Competition.html) video with speeches by Elaine Monaghan and Lee Finestein, comments by Damir Cavar, Guenther Jikeli, and participating students:
+The [award ceremony](https://isca.indiana.edu/news-events/Awards-Ceremony.-Datathon-and-Hackathon-Competition.html) video with speeches by Elaine Monaghan and Lee Feinstein, comments by Damir Cavar, [Günther Jikeli], and participating students:
 
 - [Social Media and Antisemitism Hackathon and Datathon. Awards ceremony with keynote speakers Elaine Monaghan and Lee Feinstein](https://iu.mediaspace.kaltura.com/media/Social+Media+and+Antisemitism+Hackathon+and+Datathon.+Awards+ceremony+with+keynote+speakers+Lee+Feinstein+and+Elaine+Monaghan/1_tpw4w9f5/)
 

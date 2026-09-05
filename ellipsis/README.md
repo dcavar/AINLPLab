@@ -60,7 +60,7 @@ The main corpus code and data links can be found at:
 
 ## Presentations
 
-- [Vance Holthenrichs], [Damir Cavar], [Zoran Tiganj], [Billy Dickson] (May 2024) *On Ellipsis in Slavic: The Ellipsis Corpus and Natural Language Processing Results* (16-19 May 2024) at the [Formal Approaches to Slavic Linguistics 33](https://sites.google.com/view/fasl33) ([FASL33](https://sites.google.com/view/fasl33)), Halifax, Canada. ([slides](/publications/Ellipsis_IU_FASL.pdf))
+- [Van Holthenrichs], [Damir Cavar], [Zoran Tiganj], [Billy Dickson] (May 2024) *On Ellipsis in Slavic: The Ellipsis Corpus and Natural Language Processing Results* (16-19 May 2024) at the [Formal Approaches to Slavic Linguistics 33](https://sites.google.com/view/fasl33) ([FASL33](https://sites.google.com/view/fasl33)), Halifax, Canada. ([slides](/publications/Ellipsis_IU_FASL.pdf))
 
 - [Damir Cavar], [Ludovic Mompelat], [Muhammad S. Abdo] (2024) *The Hoosier Ellipsis Corpus (HELC): Documenting Linguistic Dark Matter*. Poster presented at the [Midwest Speech and Language Days](https://ai.engin.umich.edu/news/midwest-speech-and-language-days/) at the University of Michigan in Ann Arbor, April 15-16, 2024. ([poster](/publications/IU_Poster_1_MSLD_2024.pdf))
 
@@ -81,7 +81,6 @@ This presentation is about ellipsis constructions in Arabic and three types of e
 [Billy Dickson]: https://www.linkedin.com/in/billy-dickson/ "Billy Dickson"
 [Günther Jikeli]: https://news.iu.edu/iu-experts/profile/m/297/jikeli-gunther "Günther Jikeli"
 [Van Holthenrichs]: https://russian.indiana.edu/about/instructors/holthenrichs-van.html "Van Holthenrichs"
-[Vance Holthenrichs]: https://russian.indiana.edu/about/instructors/holthenrichs-van.html "Van Holthenrichs"
 [Ludovic V. Mompelat]: https://www.linkedin.com/in/ludovic-mompelat-8a1960b8/ "Ludovic V. Mompelat"
 [Ludovic Mompelat]: https://www.linkedin.com/in/ludovic-mompelat-8a1960b8/ "Ludovic V. Mompelat"
 [Muhammad S. Abdo]: https://www.linkedin.com/in/muhsabrys/ "Muhammad S. Abdo"

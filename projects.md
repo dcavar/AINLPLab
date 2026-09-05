@@ -105,3 +105,17 @@ See for example:
 
 If you are interested in joining our [Rust] tutorials with a focus on using [Rust] for [NLP] and [AI] or in Robotics environments (with the [Robot Operating System] ([ROS])), please get in touch!
 
+
+[Python]: https://www.python.org/ "Python"
+[Rust]: https://www.rust-lang.org/ "Rust Language"
+[Apache Jena]: https://jena.apache.org/ "Apache Jena"
+[Fluree]: https://flur.ee/ "Fluree"
+[oxigraph]: https://github.com/oxigraph/ "oxigraph"
+[AllegroGraph]: https://allegrograph.com/ "AllegroGraph"
+[GraphDB]: https://www.ontotext.com/products/graphdb/ "GraphDB"
+[Neo4j]: https://neo4j.com/ "Neo4j"
+[NLP]: https://en.wikipedia.org/wiki/Natural_language_processing "Natural Language Processing"
+[AI]: https://en.wikipedia.org/wiki/Artificial_intelligence "Artificial Intelligence"
+[Robot Operating System]: https://www.ros.org/ "Robot Operating System"
+[ROS]: https://www.ros.org/ "Robot Operating System"
+
