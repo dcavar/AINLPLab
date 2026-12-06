@@ -42,7 +42,7 @@ The topics to discuss, papers to read, or presentations to listen to during the 
 | ---------- | --------- |
 | 11/26/2025 | Thanksgiving Break |
 | ---------- | --------- |
-| 12/04/2025 | Regular meeting: NIDA Drugs AI and Ontology project |
+| 12/03/2025 | Regular meeting: NIDA Drugs AI and Ontology project |
 | ---------- | --------- |
 | 12/10/2025 | Regular meeting: NIDA Drugs AI and Ontology project |
 | ---------- | --------- |

@@ -12,7 +12,7 @@
     - Contains attributes such as Document Creation Time, Type (e.g. Date, Time, Duration, Set) and Temporal Function, among others.
 - Events
     - Marked using the EVENT tag
-    - Lists particular informtion about the event such as event class (e.g. Reporting, Perception, Aspectual, I-Action, I-State, Occurence)
+    - Lists particular information about the event such as event class (e.g. Reporting, Perception, Aspectual, I-Action, I-State, Occurrence)
     - In the ISO-TimeML standard, tense and aspect are also listed under the EVENT tag.
 <!--- need to distinguish these better--->
 - Signals
@@ -20,7 +20,7 @@
     - Mark function words that establish a relationship between two events, or a time and an event (e.g. before, after, when)
 - Links
     - Specifies relationship between events, times, or time and events
-    - Encodes informtion such as durations and ordering relationships
+    - Encodes information such as durations and ordering relationships
     - Three types of links including T-LINK (temporal link), S-LINK (subordinate link), and A-LINK (aspectual link)
 
 
@@ -33,7 +33,7 @@
 - Timeline
     - Integer
     - Ordering of an event in relationship to all other events.
-    - Duplicate values indicate simultaneous occurence.
+    - Duplicate values indicate simultaneous occurrence.
 - Local
     - Two Event IDs in sequence
     - e.g. (2, 1) where event with EventID = 2 occurs before event with EventID = 1

@@ -17,7 +17,7 @@ See the public calendar with all the meeting times and details: [AI &amp; NLP La
 
 ## Schedule
 
-The topics to discuss, papers to read, or presentations to listen to during the Summer of 2026:
+The topics to discuss, papers to read, or presentations to listen to during the Fall of 2026:
 
 | **Date** | **Topic** |
 | -------- | --------- |
@@ -65,8 +65,8 @@ The topics to discuss, papers to read, or presentations to listen to during the 
 ## News <a name="News"></a>
 
 - Cavar, D., Daniel Quigley, Sam Gray Miller (2026) Quantum Computing with AI Embeddings and Training of Hybrid Classical/Quantum AI Models (MLMs and LLMs). Tutorial at the [2026 IEEE 2nd International Conference on Quantum Artificial Intelligence](https://attend.ieee.org/qai-2026/) ([QAI](https://attend.ieee.org/qai-2026/)) in Nottingham, UK.
-- Cavar, D., Peter Sullivan, Shane Sparks, Sam Gray Miller, Ronit Jha, Ayomide Jeje, Yanin Charoenpomsawat (2026) [Training Language Models and Embeddings for Hybrid Classical/Quantum Computing](/publications/MSLD_2026_CBIRD_Poster1.pdf). Poster presented at the [Midwest Speech and Language Days](https://nlp.cs.illinois.edu/msld.html) at the [University of Illinois in Urbana-Champaign](https://illinois.edu/).
-- Cavar, D., Shane Sparks, Soren DeHaan, Ronit Jha, Ayomide Jeje, Yanin Charoenpomsawat, Sam Gray Miller (2026) Hybrid Classical-Quantum Language and World Models for AI - [CBIRD](https://quantum-computing-lab.org/cbird), Poster presentation at the [Center for Quantum Technologies](https://www.purdue.edu/cqt/) ([CQT](https://www.purdue.edu/cqt/)) Meeting 2026 at [Notre Dame](https://www.nd.edu/), 1st of April, 2026.
+- Cavar, D., Peter Sullivan, Shane Sparks, Sam Gray Miller, Ronit Jha, Ayomide Jeje, Yanin Charoenpornsawat (2026) [Training Language Models and Embeddings for Hybrid Classical/Quantum Computing](/publications/MSLD_2026_CBIRD_Poster1.pdf). Poster presented at the [Midwest Speech and Language Days](https://nlp.cs.illinois.edu/msld.html) at the [University of Illinois in Urbana-Champaign](https://illinois.edu/).
+- Cavar, D., Shane Sparks, Soren DeHaan, Ronit Jha, Ayomide Jeje, Yanin Charoenpornsawat, Sam Gray Miller (2026) Hybrid Classical-Quantum Language and World Models for AI - [CBIRD](https://quantum-computing-lab.org/cbird), Poster presentation at the [Center for Quantum Technologies](https://www.purdue.edu/cqt/) ([CQT](https://www.purdue.edu/cqt/)) Meeting 2026 at [Notre Dame](https://www.nd.edu/), 1st of April, 2026.
 - Cavar, D. "*From Vectors to Qubits: Rethinking AI Models for the Hybrid Classical–Quantum Era*," invited keynote lecture, September 16-18, 2026 at the [37th Central European Conference on Information and Intelligent Systems](https://ceciis.foi.hr/) ([CECIIS 2026](https://ceciis.foi.hr/)), Varaždin, Croatia.
 - Cavar, D. "*Hybrid Classical/Quantum Data Structures And Experiments For New AI Architectures*," March 25, 2026, Research Technologies Speaker Series, Cyberinfrastructure Building, Indiana University.
 - [Quantum AI Conference 2026](https://qnlp.ai/) (website currently being updated) will be August 14th–16th on the IUI campus in Indianapolis! Stay tuned for updates!
@@ -165,7 +165,7 @@ Relevant literature from Cognitive Science and Psychology:
 ## Tools and Technologies <a name="tools_and_technologies"></a>
 
 - [Qiskit] - Open-Source Quantum Development
-- [Wolfram Quantum Framework] - omputation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
+- [Wolfram Quantum Framework] - Computation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
 - [lambeq], Python library for experimental Quantum Natural Language Processing (QNLP)
 - [tket], a quantum SDK
     - [pytket], a quantum computing toolkit and optimizing compiler by Quantinuum

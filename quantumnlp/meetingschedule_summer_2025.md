@@ -16,11 +16,9 @@ The topics discussed, papers read, and presentations by guest speakers during th
 
 | **Date**   | **Topic** |
 | ---------- | --------- |
-| 05/22/2025 | regular meeting, project coordinaton on Quantum Embeddings, Hamiltonians, similarity experiments |
+| 05/22/2025 | regular meeting, project coordination on Quantum Embeddings, Hamiltonians, similarity experiments |
 | ---------- | --------- |
-| 05/29/2025 | regular meeting, project coordinaton on Quantum Embeddings, Hamiltonians, similarity experiments |
-| ---------- | --------- |
-| 05/29/2025 | Paper preparation, submission, [Conference preparation](https://qnlp.ai/) |
+| 05/29/2025 | regular meeting, project coordination on Quantum Embeddings, Hamiltonians, similarity experiments |
 | ---------- | --------- |
 | 06/05/2025 | Paper preparation, submission, [Conference preparation](https://qnlp.ai/) |
 | ---------- | --------- |

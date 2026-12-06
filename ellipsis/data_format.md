@@ -43,14 +43,14 @@ Between the initial meta-data and the first example is at least one empty line.
 
 The location of elided words or phrases is indicated by 3 underline characters.
 
-Between the sentence with ellipsis and the same sentence with ellipsis undone is a seperator of 4 dashes.
+Between the sentence with ellipsis and the same sentence with ellipsis undone is a separator of 4 dashes.
 
 
 That is:
 - the target sentence containing elided elements is preceded by at least one empty line
-- a sparation line with 4 dashes splits it from the full-form sentence without ellipsis
+- a separation line with 4 dashes splits it from the full-form sentence without ellipsis
 
-In addition, context preceding or following the ellipsis construction can be added to the example, indicated with `B:` for "before" and with `A:` for "after" context. The before and after lines should be in the same order as the lines in the narrative or context where the ellipsis construction is found. See the example below. The context can be specified immediately after the ellipsis construction or after the full-form sentence without ellipsis as in the two example below.
+In addition, context preceding or following the ellipsis construction can be added to the example, indicated with `B:` for "before" and with `A:` for "after" context. The before and after lines should be in the same order as the lines in the narrative or context where the ellipsis construction is found. See the example below. The context can be specified immediately after the ellipsis construction or after the full-form sentence without ellipsis as in the two examples below.
 
 Example 1:
 

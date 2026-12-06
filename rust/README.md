@@ -26,3 +26,7 @@ If you are interested in joining our [Rust] tutorials with a focus on using [Rus
 [NLP-Lab.org]: http://nlp-lab.org/ "NLP-Lab.org"
 [Python]: https://www.python.org/ "Python"
 [Rust]: https://www.rust-lang.org/ "Rust Language"
+[NLP]: https://en.wikipedia.org/wiki/Natural_language_processing "Natural Language Processing"
+[AI]: https://en.wikipedia.org/wiki/Artificial_intelligence "Artificial Intelligence"
+[Robot Operating System]: https://www.ros.org/ "Robot Operating System"
+[ROS]: https://www.ros.org/ "Robot Operating System"
