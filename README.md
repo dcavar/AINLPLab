@@ -7,13 +7,11 @@ The AI &amp; NLP Lab is located at [Indiana University at Bloomington](https://i
 
 There are two independent group meetings: the AI &amp; NLP Lab, which discusses general AI and NLP topics, and the [Quantum AI Lab](https://quantum-computing-lab.org/). In addition, we organize occasional talks related to Quantum AI.
 
-**AI &amp; NLP Lab Meetings: During the Fall Semester of 2026, we meet in person every week in Luddy Hall (BL IF) 0002, every Friday from 4:00 to 5:30 PM. (See Teams and email announcements for more details.)**
+**AI &amp; NLP Lab Meetings: During the Spring Semester of 2027, we meet in person every week in Luddy Hall (BL IF) room TBA, every TBA from TBA to TBA PM. (See Teams and email announcements for more details.)**
 
-**[The Quantum AI Lab](https://quantum-computing-lab.org/) meetings are in Luddy Hall (BL IF) 0002 every Thursday from 5:30 to 7:00 PM.**
+**[The Quantum Computing AI Lab](https://quantum-computing-lab.org/) meetings are in Luddy Hall (BL IF) room TBA every TBA from TBA to TBA PM.**
 
-**There are no scheduled [The Quantum AI Lab Talks](https://quantum-computing-lab.org/) for Fall Semester 2026.**
-
-**Please contact [Damir Cavar] if you are interested in joining the Quantum AI Lab or the AI &amp; NLP Lab meetings.**
+**Please contact [Damir Cavar] if you are interested in joining the Quantum Computing AI Lab or the AI &amp; NLP Lab meetings.**
 
 
 - [Publications](/publications)
