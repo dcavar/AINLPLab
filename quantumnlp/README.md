@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/
+title: "Quantum AI (QAI) and Quantum NLP"
+date: 2026-08-18
+author: Damir Cavar
+description: "Quantum AI Lab at Indiana University Bloomington covering hybrid classical-quantum AI, Quantum NLP, CBIRD, NLQK, study group schedules, literature, tools, and events."
+keywords: "Quantum AI, QAI, Quantum NLP, QNLP, Quantum Computing, Hybrid Classical-Quantum AI, CBIRD, NLQK, Qiskit, lambeq, Indiana University"
 ---
 
 # Quantum AI (QAI)

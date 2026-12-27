@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Python spaCy to JSON-NLP Module"
+date: 2026-12-27
+author: Damir Cavar
+description: "Documentation and repository links for the Python spaCy-JSON-NLP module mapping spaCy NLP pipeline output to the JSON-NLP schema."
+keywords: "spaCy, JSON-NLP, Python NLP, NLP Pipeline, AI & NLP Lab"
+---
+
 ## Welcome to Python spaCy to JSON-NLP Module Page
 
 See for more details:

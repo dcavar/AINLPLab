@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Antisemitism and Hate-Speech in Social Media"
+date: 2026-12-27
+author: Damir Cavar
+description: "Research, corpora, machine learning classification models, publications, and Datathon/Hackathon resources on detecting antisemitism and hate speech in social media."
+keywords: "Antisemitism Detection, Hate Speech, Social Media Analytics, NLP, Machine Learning, Datathon, Hackathon, Corpus Annotation, Indiana University"
+---
+
 # Antisemitism and Hate-Speech in Social Media
 
 The antisemitism hackathon and datathon 2023 and 2024 are documented here:

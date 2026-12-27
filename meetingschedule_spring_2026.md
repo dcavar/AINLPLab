@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab Meeting Schedule - Spring 2026"
+date: 2025-05-19
+author: Damir Cavar
+description: "Schedule of weekly meetings and milestones for the AI & NLP Lab during Spring 2026, covering NIDA Drugs AI and Ontology, Dove Recovery House, Medical Knowledge Graphs, and MSLD posters."
+keywords: "AI & NLP Lab, Meeting Schedule, Spring 2026, NIDA Drugs AI, Dove Recovery House, Knowledge Graphs, Agentive AI, MSLD"
+---
 ## Schedule of AI &amp; NLP Lab Meetings during Spring 2026
 
 Created: [Damir Cavar], 2025-05-19

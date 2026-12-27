@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/cbird
+title: "CBIRD: Complex Bidirectional Inducer for Representation Dynamics"
+date: 2026-03-31
+author: Damir Cavar
+description: "Overview and objectives of CBIRD, a hybrid complex-valued BERT-based language model designed for classical GPU and quantum computing architectures."
+keywords: "CBIRD, Complex-Valued Neural Networks, Hybrid Classical-Quantum AI, Quantum Language Models, Quantum Embeddings, BERT, Transformers, Quantum AI"
 ---
 
 # CBIRD: Complex Bidirectional Inducer for Representation Dynamics

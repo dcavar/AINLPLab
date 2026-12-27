@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Python Xrenner to JSON-NLP Module"
+date: 2026-12-27
+author: Damir Cavar
+description: "Documentation and installation details for xrennerjsonnlp, a Python wrapper mapping Xrenner coreference and entity annotations to JSON-NLP with Flask/WSGI microservice support."
+keywords: "Xrenner, JSON-NLP, xrennerjsonnlp, Coreference Resolution, Python NLP, RESTful Microservice, Flask"
+---
+
 ## Welcome to Python Xrenner to JSON-NLP Module Page
 
 See for more details:

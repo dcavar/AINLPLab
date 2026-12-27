@@ -1,3 +1,12 @@
+---
+layout: default
+title: "AI & NLP Lab Rust Info and Links"
+date: 2022-01-01
+author: Damir Cavar
+description: "Resources, tutorials, and links for using the Rust programming language in Natural Language Processing (NLP), Artificial Intelligence (AI), RDF/SPARQL graph databases, and Robotics (ROS)."
+keywords: "Rust, Rust NLP, Rust AI, Oxigraph, RDF, SPARQL, Robotics, ROS, AI & NLP Lab"
+---
+
 ## AI &amp; NLP Lab Rust Info and Links
 
 (C) 2022 by [Damir Cavar], [AI &amp; NLP Lab]

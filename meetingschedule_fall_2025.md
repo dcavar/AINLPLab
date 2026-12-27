@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab Meeting Schedule - Fall 2025"
+date: 2025-12-12
+author: Damir Cavar
+description: "Schedule of weekly meetings and research discussions for the AI & NLP Lab during Fall 2025, focusing on NIDA Drugs AI, Ontologies, LLMs, and Agentive AI."
+keywords: "AI & NLP Lab, Meeting Schedule, Fall 2025, NIDA Drugs AI, Ontology, Agentive AI, LLMs, Knowledge Graphs"
+---
 ## Schedule of Meetings during Fall 2025
 
 Created: [Damir Cavar], 2025-12-12

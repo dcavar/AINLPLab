@@ -1,3 +1,12 @@
+---
+layout: default
+title: "The Hoosier Ellipsis Corpus - Data Format"
+date: 2024-03-20
+author: Damir Cavar
+description: "Specification of the Unicode text annotation format, ellipsis types, metadata comments, and context markers used in The Hoosier Ellipsis Corpus (THEC)."
+keywords: "Hoosier Ellipsis Corpus, Data Format, Ellipsis Annotation, Gapping, Stripping, VP Ellipsis, Sluicing, Corpus Linguistics, NLP"
+---
+
 # The Hoosier Ellipsis Corpus - Data Format
 
 Created: [Damir Cavar], 2023-06-07

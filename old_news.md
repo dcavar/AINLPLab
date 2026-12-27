@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab Old News"
+date: 2025-12-12
+author: Damir Cavar
+description: "Archive of past announcements, grants, courses, events, and presentations from the AI & NLP Lab at Indiana University Bloomington."
+keywords: "AI & NLP Lab News, News Archive, Quantum NLP, NLQK, ESSLLI 2024, Knowledge Graphs, Datathon, Indiana University"
+---
 ## AI &amp; NLP Lab Old News
 
 Created: [Damir Cavar], 2025-08-21

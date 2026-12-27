@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab - AI Science Labs"
+date: 2026-12-27
+author: Damir Cavar
+description: "The AI & Natural Language Processing Lab (AI & NLP Lab) at Indiana University Bloomington focuses on Artificial Intelligence, NLP, neuro-symbolic modeling, Knowledge Graphs, Ontologies, and Quantum AI."
+keywords: "Artificial Intelligence, AI, Natural Language Processing, NLP, Neuro-Symbolic AI, Knowledge Graphs, Ontologies, Large Language Models, LLMs, RAG, Quantum AI, Quantum NLP, Graph Neural Networks, AI for Science, AI for Medical, Indiana University"
+---
 ## Welcome to The AI &amp; NLP Lab Pages
 
 The AI &amp; Natural Language Processing Lab (AI &amp; NLP Lab) is focused on theoretical work and implementations of [Artificial Intelligence] ([AI]) and [Natural Language Processing] ([NLP]) solutions using hybrid empiricist, neural, probabilistic, and knowledge-driven approaches, with a particular interest in neuro-symbolic modeling. We are also interested in [Quantum Computing AI](https://quantum-computing-lab.org/) combined with Machine Learning ([ML]) solutions for computer vision and multi-modal information processing — an ambition closely aligned with [Steve Jobs' vision in 1985](https://youtu.be/yolkEfuUaGs).
@@ -18,6 +26,7 @@ There are two independent group meetings: the AI &amp; NLP Lab, which discusses 
 - [Software](/software)
 - [Data](/data)
 - [Projects](/projects)
+- [Blog](/blog)
 
 
 ## Schedule

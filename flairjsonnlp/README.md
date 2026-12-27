@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Python Flair to JSON-NLP Module"
+date: 2026-12-27
+author: Damir Cavar
+description: "Documentation and links for flairjsonnlp, a Python module mapping Flair NLP output to JSON-NLP with a Flask/WSGI RESTful microservice wrapper."
+keywords: "Flair, JSON-NLP, flairjsonnlp, Python NLP, RESTful Microservice, Flask, NLP Pipeline"
+---
+
 ## Welcome to Python Flair to JSON-NLP Module Page
 
 See for more details:

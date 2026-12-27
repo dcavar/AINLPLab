@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/pubs
+title: "Quantum AI and NLP Lab Publications, Talks, and Software"
+date: 2026-04-19
+author: Damir Cavar
+description: "Publications, panels, poster presentations, talks, and open-source software including NLQK from the Quantum AI and NLP Lab at Indiana University."
+keywords: "Quantum AI Publications, Quantum NLP Papers, QNLP, IEEE Quantum Week, CBIRD, NLQK, Hybrid Classical-Quantum Embeddings, Indiana University"
 ---
 
 # Quantum AI and Natural Language Processing (NLP) Lab Publications

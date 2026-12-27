@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_summer_2025
+title: "Quantum AI Lab Meeting Schedule - Summer 2025"
+date: 2025-08-13
+author: Damir Cavar
+description: "Schedule of meetings for the Quantum AI Lab during Summer 2025, focusing on Quantum Embeddings, Hamiltonians, similarity experiments, and QNLP 2025 conference preparation."
+keywords: "Quantum AI Lab, Meeting Schedule, Summer 2025, Quantum Embeddings, Hamiltonians, Quantum NLP, QNLP 2025"
 ---
 
 ## Schedule of Meetings during Summer 2025

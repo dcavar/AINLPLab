@@ -1,12 +1,13 @@
 ---
-theme: jekyll-theme-minimal
-title: AI &amp; NLP Lab Projects
+layout: default
+title: "AI & NLP Lab Projects"
+date: 2026-12-27
 author: Damir Cavar
+description: "Overview of current and past research projects at the AI & NLP Lab, including Quantum AI, Ontology Learning, Substance Abuse Knowledge and AI Systems, Agentive AI, LLMs, RAG, Knowledge Graphs, and TIE-ML."
+keywords: "AI Research Projects, NLP Projects, Quantum AI, Ontology Learning, Substance Abuse AI, Knowledge Graphs, LLMs, RAG, Agentive AI, TIE-ML, Ellipsis, Turkic Languages"
 permalink: /projects/
 ---
-
 # Projects
-
 
 ## Quantum AI
 
@@ -31,6 +32,9 @@ permalink: /projects/
 - Entailment and Reasoning over Knowledge Graphs (and Description Logic/Semantic Web): Using Temporal Graph Neural Networks, Large Language Models, and Knowledge Graphs.
 
 
+## Physical AI and World Models
+
+- Exploring [Physical AI architectures](/physical_ai/) to solve high-level semantic reasoning, e.g., knowing what a cup is and why to pick it up, utilizing multi-modal and neuro-symbolic architectures, continuous state spaces, and physics grounding, Vision-Language-Action (VLA) models, World Foundation Models (WFMs), and hybrid World-Action Models (WAMs).
 
 
 ## Time and Event Annotation
@@ -61,25 +65,12 @@ Various sub-projects support this goal; selected code repositories are available
 - Food and Nutrients AI related to Health Knowledge Graphs
 
 
-## Turkic Language Resources
-
-We are interested in corpora, NLP technologies, and Knowledge Representations for the following languages:
-
-- Azerbaijani
-- Uzbek
-
 
 ## Information Retrieval from Medical Reports
 
 - Mental Health NER and general NLP technologies in Medical and Health applications
+- Aging research using AI models and neuro-symbolic approaches
 - Food and Nutrients Knowledge Graphs related to Knowledge and Semantics technologies
-
-
-## Antisemitism and Hate-Speech in Social Media
-
-During the summer of 2020 we participated in an international Datathon and Hackathon focused on antisemitic tweets and the development of corpora and machine learning algorithms to classify tweets as antisemitic or not. See the [project page](/antisemitism) for more information on this project.
-
-- [Project Page](/antisemitism)
 
 
 ## Previous Research Topics

@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Ellipsis and Elided Elements in Natural Language: The Hoosier Ellipsis Corpus"
+date: 2024-08-17
+author: Damir Cavar
+description: "Research on syntactic ellipsis and Linguistic Dark Matter in NLP and LLMs, featuring The Hoosier Ellipsis Corpus (THEC), online resources, publications, and presentations."
+keywords: "Ellipsis, Hoosier Ellipsis Corpus, THEC, Linguistic Dark Matter, Syntactic Parsing, NLP, NLU, LLMs, Corpus Linguistics"
+---
+
 # Ellipsis and Elided Elements in Natural Language: The Hoosier Ellipsis Corpus
 
 Created: [Damir Cavar], 2023-06-07

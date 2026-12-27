@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_fall_2024
+title: "Quantum AI Lab Meeting Schedule - Fall 2024"
+date: 2025-01-12
+author: Damir Cavar
+description: "Schedule of meetings, literature discussions, and guest speaker presentations for the Quantum AI Lab during Fall 2024."
+keywords: "Quantum AI Lab, Meeting Schedule, Fall 2024, Quantum NLP, Quantum Machine Learning, Quantum Cognition, Guest Speakers, Indiana University"
 ---
 
 ## Schedule of Meetings during Fall 2024

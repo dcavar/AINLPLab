@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_fall_2025
+title: "Quantum AI Lab Meeting Schedule - Fall 2025"
+date: 2025-12-12
+author: Damir Cavar
+description: "Schedule of meetings for the Quantum AI Lab during Fall 2025, covering Complex Embeddings, Quantum Non-linearities, IEEE Quantum Week, and the CBIRD project."
+keywords: "Quantum AI Lab, Meeting Schedule, Fall 2025, Complex Embeddings, Quantum Non-linearities, CBIRD, IEEE Quantum Week"
 ---
 
 ## Schedule of Meetings during Fall 2025

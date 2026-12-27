@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab Meeting Schedule - Summer 2025"
+date: 2025-05-19
+author: Damir Cavar
+description: "Schedule of weekly meetings and research topics for the AI & NLP Lab during Summer 2025, covering Medical Knowledge Graphs, Ontology Learning, and Substance Abuse AI."
+keywords: "AI & NLP Lab, Meeting Schedule, Summer 2025, LLMs, RAG, Ontologies, Knowledge Graphs, Medical AI, Drugs and Social Media"
+---
 ## Schedule of Meetings during Summer 2025
 
 Created: [Damir Cavar], 2025-05-19

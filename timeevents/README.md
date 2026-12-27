@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Time and Event Annotation (TIE-ML)"
+date: 2022-09-01
+author: Damir Cavar
+description: "Overview, team, publications, and resources for TIE-ML (Temporal Information and Event Markup Language), an efficient annotation standard for time, events, and temporal relations."
+keywords: "TIE-ML, TimeML, Temporal Annotation, Event Sequencing, Temporal Relations, NLP, Corpus Annotation, AI & NLP Lab"
+---
+
 # Time and Event Annotation
 
 (C) 2021-2022 [Damir Cavar], Ali Abdulaziz Aljubailan, Soyoung Kim, [Billy Dickson], [Andrew Davis], [Matthew Fort], [Ludovic Mompelat], [Zoran Tiganj], [Yuna Won]

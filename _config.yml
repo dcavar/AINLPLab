@@ -1,6 +1,14 @@
 theme: jekyll-theme-minimal
 title: AI Science Labs - AI &amp; NLP Research
+author: AI & NLP Lab
 logo: /assets/img/logo-iu-red.png
 description: The AI Science Labs are focusing on AI and Natural Language Processing (NLP) research and Quantum AI
 show_downloads: false
 google_analytics: G-H2EHQ4SEQF
+permalink: /blog/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"

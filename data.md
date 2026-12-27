@@ -1,30 +1,19 @@
 ---
-theme: jekyll-theme-minimal
-title: AI &amp; NLP Lab Data
+layout: default
+title: "AI & NLP Lab Data"
+date: 2026-12-27
 author: Damir Cavar
+description: "Datasets, language corpora, and knowledge resources developed and curated by the AI & NLP Lab, including the Mueller Report Corpus, Azerbaijani resources, Food and Medical NER data, and TIE-ML corpora."
+keywords: "NLP Datasets, Language Corpora, Mueller Report Corpus, Azerbaijani Corpus, Medical NER, Food Knowledge Graph, TIE-ML, AI & NLP Lab"
 permalink: /data/
 ---
-
 # Data
-
-- The Mueller Report data set ([GitHub repo](https://github.com/SemiringInc/Mueller-Report-Corpus)). We converted the entire Mueller Report to partially annotated raw text for detailed NLP analysis and Graph Extraction.
-
-
-## Language Corpora and Data
-
-- [Azerbaijani](/turkic/)
 
 
 ## Food and Health Related Data
 
 - Medical NER - Mental Health
 - Food Knowledge Graph
-
-
-
-## TIE-ML Corpora
-
-- [TIE-ML GitHub repo](https://github.com/dcavar/tieml)
 
 
 

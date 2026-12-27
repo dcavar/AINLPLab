@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Python Polyglot to JSON-NLP Module"
+date: 2026-12-27
+author: Damir Cavar
+description: "Documentation and repository links for the Python Polyglot-JSON-NLP module mapping Polyglot NLP annotations to the JSON-NLP schema."
+keywords: "Polyglot, JSON-NLP, Python NLP, Multilingual NLP, NLP Pipeline, AI & NLP Lab"
+---
+
 ## Welcome to Python Polyglot to JSON-NLP Module Page
 
 See for more details:

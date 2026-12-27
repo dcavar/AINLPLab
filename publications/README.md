@@ -1,3 +1,12 @@
+---
+layout: default
+title: "AI & NLP Lab Publications and Presentations"
+date: 2026-12-27
+author: Damir Cavar
+description: "Publications, conference papers, posters, presentations, and open-source code repositories from the AI & NLP Lab at Indiana University Bloomington."
+keywords: "AI & NLP Lab Publications, NLP Papers, Quantum NLP, Ellipsis, Knowledge Graphs, Ontologies, TIE-ML, JSON-NLP, Indiana University"
+---
+
 ## Online tutorials and videos
 
 

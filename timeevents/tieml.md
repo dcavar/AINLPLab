@@ -1,3 +1,12 @@
+---
+layout: default
+title: "TimeML and TIE-ML Comparison"
+date: 2022-09-01
+author: Damir Cavar
+description: "Technical comparison of TimeML (TIMEX3, EVENT, SIGNAL, T-LINK/S-LINK/A-LINK) and TIE-ML (EventID, Timeline, Local, Reference, Link, Tense, Perfect, Progressive) temporal annotation schemes."
+keywords: "TimeML, TIE-ML, TIMEX3, Temporal Annotation, Event Markup, Tense and Aspect, Temporal Relations, NLP"
+---
+
 ##### September 2022
 
 # <center>TimeML and TieML</center>

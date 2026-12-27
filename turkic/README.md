@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Resources and Technologies for Turkic Languages"
+date: 2026-12-27
+author: Damir Cavar
+description: "Language resources, corpora, treebanks, dictionaries, and Anki vocabulary sets for Turkic languages including Azerbaijani, Uzbek, and Turkish."
+keywords: "Turkic Languages, Azerbaijani, Uzbek, Turkish, Language Corpora, Treebanks, Dictionaries, Anki Vocabulary, NLP"
+---
+
 # Resources and Technologies for Turkic Languages
 
 

@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Knowledge Graphs from Data, Unstructured Text, and Images"
+date: 2026-12-27
+author: Damir Cavar
+description: "AI & NLP Lab research on extracting and visualizing Knowledge Graphs from structured data, unstructured text, and images using LLMs, GraphRAG, and symbolic knowledge representations."
+keywords: "Knowledge Graph Extraction, Knowledge Graphs, LLMs, GraphRAG, Symbolic Knowledge Representation, Information Extraction, AI & NLP Lab"
+---
+
 # Knowledge Graphs from Data, Unstructured Text, and Images
 
 This was the focus from Fall 2024 through Fall 2025.

@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Ontology Learning"
+date: 2026-12-27
+author: Damir Cavar
+description: "AI & NLP Lab project focused on learning ontologies from structured and unstructured information sources using Large Language Models and symbolic knowledge representations."
+keywords: "Ontology Learning, Ontologies, Knowledge Representation, LLMs, Semantic Web, Description Logic, AI & NLP Lab"
+---
+
 # Ontology Learning
 
 This project is focused on learning ontologies from structured and unstructured information sources.

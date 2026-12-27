@@ -1,3 +1,11 @@
+---
+layout: default
+title: "AI & NLP Lab Meeting Schedule - Spring 2025"
+date: 2025-05-19
+author: Damir Cavar
+description: "Schedule of weekly meetings, research discussions, and guest presentations for the AI & NLP Lab during Spring 2025."
+keywords: "AI & NLP Lab, Meeting Schedule, Spring 2025, LLMs, RAG, Knowledge Graphs, Hate Speech, Emotion Detection, Indiana University"
+---
 ## Schedule of AI &amp; NLP Lab Meetings during Spring 2025
 
 Created: [Damir Cavar], 2025-05-19

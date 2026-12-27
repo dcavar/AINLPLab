@@ -1,10 +1,12 @@
 ---
-theme: jekyll-theme-minimal
-title: AI &amp; NLP Lab Software
+layout: default
+title: "AI & NLP Lab Software"
+date: 2026-12-27
 author: Damir Cavar
+description: "Open-source software, tools, and libraries developed by the AI & NLP Lab, including NLQK, the Hoosier Ellipsis Corpus tools, JSON-NLP modules, TIE-ML tools, and Rust NLP resources."
+keywords: "NLP Software, NLQK, Quantum NLP, JSON-NLP, Py-JSON-NLP, Flair, spaCy, NLTK, Polyglot, Xrenner, TIE-ML, Hoosier Ellipsis Corpus, Rust NLP"
 permalink: /software/
 ---
-
 # Software
 
 ## Quantum Tools

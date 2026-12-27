@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_summer_2026
+title: "Quantum AI Lab Meeting Schedule - Summer 2026"
+date: 2026-08-18
+author: Damir Cavar
+description: "Schedule of meetings for the Quantum AI Lab during Summer 2026, focusing on Classical and Quantum Embeddings, CBIRD model training results, and Quantum AI 2026 preparation."
+keywords: "Quantum AI Lab, Meeting Schedule, Summer 2026, CBIRD, Quantum Embeddings, Quantum AI 2026, Indiana University"
 ---
 
 ## Schedule of Meetings during Summer 2026

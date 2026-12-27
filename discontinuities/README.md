@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Discontinuities and Non-local Dependencies in Natural Language"
+date: 2024-03-22
+author: Damir Cavar
+description: "AI & NLP Lab research project on NLP and LLM processing of syntactic discontinuities and Long-Distance Dependencies (LDDs), including the Hoosier Discontinuity Corpus."
+keywords: "Syntactic Discontinuities, Non-local Dependencies, Long-Distance Dependencies, LDD, Hoosier Discontinuity Corpus, NLP, LLMs, Syntax"
+---
+
 # Discontinuities and Non-local Dependencies in Natural Language
 
 Created: [Damir Cavar], 2023-06-07

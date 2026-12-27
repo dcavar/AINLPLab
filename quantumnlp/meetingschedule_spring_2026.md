@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_spring_2026
+title: "Quantum AI Lab Meeting Schedule - Spring 2026"
+date: 2026-05-28
+author: Damir Cavar
+description: "Schedule of meetings for the Quantum AI Lab during Spring 2026, covering Classical and Quantum Embeddings, CBIRD model training, CQT presentations, and Quantum AI 2026."
+keywords: "Quantum AI Lab, Meeting Schedule, Spring 2026, CBIRD, Quantum Embeddings, CQT, Qiskit, Quantum AI 2026"
 ---
 
 ## Schedule of Meetings during Spring 2026

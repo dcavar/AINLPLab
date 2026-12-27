@@ -1,6 +1,11 @@
 ---
 layout: redirect
 redirect_to: https://quantum-computing-lab.org/meetingschedule_spring_2025
+title: "Quantum AI Lab Meeting Schedule - Spring 2025"
+date: 2025-05-19
+author: Damir Cavar
+description: "Schedule of meetings and research sessions for the Quantum AI Lab during Spring 2025, covering Quantum Embeddings experiments and QNLP.AI conference planning."
+keywords: "Quantum AI Lab, Meeting Schedule, Spring 2025, Quantum Embeddings, QNLP.AI, Quantum NLP, Indiana University"
 ---
 
 ## Schedule of Meetings during Spring 2025

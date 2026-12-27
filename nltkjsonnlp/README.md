@@ -1,3 +1,12 @@
+---
+layout: default
+title: "Python NLTK to JSON-NLP Module"
+date: 2026-12-27
+author: Damir Cavar
+description: "Documentation and repository links for the Python NLTK-JSON-NLP module mapping Natural Language Toolkit (NLTK) output to the JSON-NLP schema."
+keywords: "NLTK, JSON-NLP, Python NLP, Natural Language Toolkit, NLP Pipeline, AI & NLP Lab"
+---
+
 ## Welcome to Python NLTK to JSON-NLP Module Page
 
 See for more details:
